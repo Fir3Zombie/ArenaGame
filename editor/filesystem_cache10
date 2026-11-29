@@ -1,0 +1,36 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1795909581
+arena_picture_area.tscn::PackedScene::7422009112439583296::1795719937::0::1::::<><><>0<>0<><>::uid://c2ju8x1h67tp8::::res://scripts/arena_1.gd<>uid://bhyrp601qcrry::::res://art/stage designs/platform.png<>uid://be2qiw7m7q6m7::::res://art/stage designs/background.png
+canvas_layer.tscn::PackedScene::2945497515212773632::1795551478::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::9036358193594422816::1795461035::1795461041::1::::<><><>0<>0<>b9bbaf801db4d09e93ca72129d3b0225<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://art/::1795817207
+::res://art/charecters/::1795632292
+Planyer_1.png::CompressedTexture2D::7051494016395152233::1795632291::1795632292::1::::<><><>0<>0<>9ba999c275821a4a78566bacff2a9b48<>res://.godot/imported/Planyer_1.png-690baa5c7cdd4782fe70e606cc7bb17a.ctex::
+Planyer_2.png::CompressedTexture2D::1385306857574680736::1795632289::1795632289::1::::<><><>0<>0<>83ebbd9e48beafc7dedb3b0b39d5b397<>res://.godot/imported/Planyer_2.png-7da8f41a9ae9a10ae3f451472b3a312a.ctex::
+::res://art/stage designs/::1795910653
+background.png::CompressedTexture2D::2723901221376444596::1795632286::1795632287::1::::<><><>0<>0<>43c1c15d8e221d1377d6c2a4b5678350<>res://.godot/imported/background.png-309b917b4bf0a74d7bd9ac460a84b039.ctex::
+island background.png::CompressedTexture2D::6175348837398994009::1795909572::1795909582::1::::<><><>0<>0<>b69e357ec087fcf88705b88400c1974c<>res://.godot/imported/island background.png-21f25976efe372976abfd3b8305266cc.ctex::
+mini platform.png::CompressedTexture2D::5276428621362735399::1795817167::1795817203::1::::<><><>0<>0<>1efdac9dc5f868f398a50117a0407afa<>res://.godot/imported/mini platform.png-d719d60dde0f7127d5c0bf193fadb0eb.ctex::
+platform.png::CompressedTexture2D::2928348299089131822::1795553585::1795553648::1::::<><><>0<>0<>5943ae1fde53816ada8b1d13232a6a62<>res://.godot/imported/platform.png-4ead4a43e5425bd750aecdc2ead4c984.ctex::
+play_button.png::CompressedTexture2D::7673833553577065714::1795634705::1795817208::1::::<><><>0<>0<>4276c7467baff0952b2583fc67c0fbb8<>res://.godot/imported/play_button.png-dd53c0803edab92124de6255223b01b9.ctex::
+Screenshot 2026-11-29 000320.png::CompressedTexture2D::6285947613892210171::1795910653::1795910653::1::::<><><>0<>0<>73e239c6caebb6e78482240ee3212a25<>res://.godot/imported/Screenshot 2026-11-29 000320.png-16e44df48d7dbc0e94de3601328680d7.ctex::
+second arena.png::CompressedTexture2D::5151684380833592343::1795817190::1795817214::1::::<><><>0<>0<>c0c47ba7836877943d4e33fa8515ed73<>res://.godot/imported/second arena.png-33381b3d67907b6b774def492d35dd90.ctex::
+::res://scenes/::1795909723
+ac71f20a-c787-4e67-96f5-b03754731534.png::CompressedTexture2D::6877392002337912543::1795719997::1795719998::1::::<><><>0<>0<>3a44329d4a32325c6701f01fea58a125<>res://.godot/imported/ac71f20a-c787-4e67-96f5-b03754731534.png-d3b7c1436f45e54c0061bad5796cebc6.ctex::
+arena_1.tscn::PackedScene::3430090742737687217::1795877133::0::1::::<><><>0<>0<><>::uid://c2ju8x1h67tp8::::res://scripts/arena_1.gd<>uid://csgqo5d6cu0lf::::res://scenes/Player_1.tscn<>uid://d4rdjlxtskqr::::res://scenes/player_2.tscn<>uid://bhyrp601qcrry::::res://art/stage designs/platform.png<>uid://sue0lqa3ra70::::res://scenes/score.gd<>uid://cswf75f2q1yqb::::res://scripts/score.gd<>uid://be2qiw7m7q6m7::::res://art/stage designs/background.png
+arena_2.gd::GDScript::8449351030346181308::1795892886::0::1::::<>Node2D<><>0<>0<><>::
+arena_2.tscn::PackedScene::8691610574045956536::1795909723::0::1::::<><><>0<>0<><>::uid://dsm6tvato72xc::::res://scenes/arena_2.gd<>uid://chf7aj3afdfql::::res://art/stage designs/mini platform.png<>uid://cfnrqvm4v6ynv::::res://art/stage designs/second arena.png<>uid://csgqo5d6cu0lf::::res://scenes/Player_1.tscn<>uid://d4rdjlxtskqr::::res://scenes/player_2.tscn<>uid://sue0lqa3ra70::::res://scenes/score.gd<>uid://cswf75f2q1yqb::::res://scripts/score.gd<>uid://ct8ndfwcs4k8h::::res://art/stage designs/island background.png
+map_select.gd::GDScript::1674620637480839011::1795723080::0::1::::<>Node2D<><>0<>0<><>::
+map_select.tscn::PackedScene::4630678695147740803::1795723105::0::1::::<><><>0<>0<><>::uid://x4g00mljxktn::::res://scenes/map_select.gd<>uid://c48pv2sxoqlox::::res://scenes/ac71f20a-c787-4e67-96f5-b03754731534.png
+menu.gd::GDScript::4233610339618136654::1795723069::0::1::::<>Node2D<><>0<>0<><>::
+menu.tscn::PackedScene::5040655439114268886::1795817207::0::1::::<><><>0<>0<><>::uid://b1k17c8mgfwbm::::res://scenes/menu.gd<>uid://dhli6gudim7bq::::res://art/stage designs/play_button.png
+Player_1.tscn::PackedScene::6049624874140979391::1795892251::0::1::::<><><>0<>0<><>::uid://c4py2e31wagke::::res://scripts/Player_1.gd<>uid://c7p2cudrk84sj::::res://art/charecters/Planyer_1.png
+player_2.tscn::PackedScene::271471522814699833::1795888768::0::1::::<><><>0<>0<><>::uid://cvrgr1s8cnh7o::::res://scripts/player_2.gd<>uid://t0b2iub77xmm::::res://art/charecters/Planyer_2.png
+score.gd::GDScript::1304974855896275617::1795892764::0::1::::<>Label<><>0<>0<><>::
+::res://scripts/::1795892769
+arena_1.gd::GDScript::6687794065016528059::1795552051::0::1::::<>Node2D<><>0<>0<><>::
+Global.gd::GDScript::7873405093762811169::1795643397::0::1::::<>Node<><>0<>0<><>::
+Player_1.gd::GDScript::6840789178020517136::1795892208::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player_2.gd::GDScript::6282297560973025426::1795892208::0::1::::<>CharacterBody2D<><>0<>0<><>::
+score.gd::GDScript::6082019178502603505::1795892769::0::1::::<>Label<><>0<>0<><>::
+::res://stages/::1795461573
